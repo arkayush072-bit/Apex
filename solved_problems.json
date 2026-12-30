@@ -1,18 +1,20 @@
 {
   "solved_ids": [
     9,
-    13
+    13,
+    14,
+    26
   ],
   "last_difficulty": "Easy",
   "counts": {
-    "Easy": 2,
+    "Easy": 4,
     "Medium": 0,
     "Hard": 0
   },
   "domains_solved": {
-    "Cybersecurity": 0,
+    "Cybersecurity": 1,
     "ML_AI": 2,
-    "DataScience": 0,
+    "DataScience": 1,
     "UI_UX": 0
   }
 }
